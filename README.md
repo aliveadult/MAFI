@@ -38,28 +38,6 @@ MAFI was developed on a Linux environment with CUDA 12.4
 
 Hardware: Two NVIDIA GeForce RTX 4090（24G）
 
-## 🔗 Install ESM Model
-
-If you want to install the ESM model, you can use the following command:
-
-```
-pip install fair-esm
-```
-
-```
-pip install git+https://github.com/facebookresearch/esm.git
-```
-
-If you need to use a specific version of the ESM model, it will be automatically downloaded when you run the code for the first time. If the automatic download fails, you can manually download the model file from the official ESM model repository and place it in the appropriate directory.This section is mainly used to generate protein contact diagrams for easy input into the model. Of course, you can also use the provided protein contact diagram files.
-
-Next,you need to follow the same steps to download the corresponding esm3 weight file in 
-
-```
-https://huggingface.co
-```
-This allows you to use it to generate protein evolutionary information sequences.
-
-
 ## 🖥️ Run Code
 After thorough preparation, the code file can now be run.
 ```
