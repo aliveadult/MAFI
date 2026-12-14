@@ -9,7 +9,7 @@ MAFI: A Multi-Modal Attention Framework that combines protein evolutionary infor
 ## 📁 Dataset
 
 ### Proteins, Small molecules, and Affinity values
-To ensure the accuracy and generalisation capability of the model, this study used six authoritative datasets: Davis, KIBA, PDBbind, Toxcast, Binding DB, and Metz. The following is a brief description of each dataset and the link to obtain it:
+To ensure the accuracy and generalisation capability of the model, this study used five authoritative datasets: Davis, KIBA, PDBbind, Toxcast, and Binding DB. The following is a brief description of each dataset and the link to obtain it:
 
 1. Davis Dataset: Records protein-drug molecular binding affinity data for model training and validation. This dataset provides rich protein-drug interaction information, aiding the model in learning predictive patterns for binding affinity. It can be downloaded via the following link: [Davis Dataset](https://davischallenge.org/).
 
@@ -20,8 +20,6 @@ To ensure the accuracy and generalisation capability of the model, this study us
 4. Toxcast Dataset: Covers toxicological data for various chemicals. This dataset provides models with rich toxicological information, aiding in toxicity prediction tasks. It can be accessed via the following link: [Toxcast Dataset](https://www.epa.gov/chemical-research).
 
 5. Binding DB Dataset: Contains binding data for protein-ligand complexes. This dataset provides a large number of binding affinity measurements, offering abundant data support for model training. The download link is: [Binding_DB Dataset](https://www.bindingdb.org/rwd/bind/index.jsp).
-
-6. Metz Dataset: Used for toxicity prediction studies of compounds. This dataset focuses on toxicity assessment of compounds, providing critical data support for toxicity prediction tasks. It can be downloaded via the following link: [Metz Dataset](https://www.selectdataset.com/dataset/).
 
 Users can download the datasets based on their characteristics and research needs, perform corresponding preprocessing operations, and fully leverage the advantages of these datasets to enhance model performance and generalisation capabilities.
 
