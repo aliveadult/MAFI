@@ -23,12 +23,12 @@ To ensure the accuracy and generalisation capability of the model, this study us
 
 Users can download the datasets based on their characteristics and research needs, perform corresponding preprocessing operations, and fully leverage the advantages of these datasets to enhance model performance and generalisation capabilities.
 
-### Protein Contact Map
+[### Protein Contact Map
 
 Before starting model training, we use the ESM3 model to predict contact maps. The ESM3 model can predict the spatial proximity relationships between atoms in protein-ligand complexes based on protein sequence information, thereby generating corresponding contact maps. These contact maps include important details such as contact locations, contact types, and contact strengths, providing rich structural feature data for model training and helping the model better understand the interaction patterns between proteins and ligands.
 
 You can also download the corresponding protein contact maps from the corresponding URL: 
-https://drive.google.com/drive/u/0/folders/1CUmgidEv5L-rxL21CKM_eEPaSPnbhM61
+https://drive.google.com/drive/u/0/folders/1CUmgidEv5L-rxL21CKM_eEPaSPnbhM61](https://gemini.google.com/app/50797586bc5b06c2#:~:text=Gemini%20%E8%AF%B4-,Protein%20Contact%20Map,evolutionaryscale.ai,-Neon)
 
 ## ✨ Operating System
 MAFI was developed on a Linux environment with CUDA 12.4
