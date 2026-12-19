@@ -27,8 +27,7 @@ Users can download the datasets based on their characteristics and research need
 
 Before starting model training, we use the ESM3 model to predict contact maps. The ESM3 model can predict the spatial proximity relationships between atoms in protein-ligand complexes based on protein sequence information, thereby generating corresponding contact maps. These contact maps include important details such as contact locations, contact types, and contact strengths, providing rich structural feature data for model training and helping the model better understand the interaction patterns between proteins and ligands.
 
-You can also download the corresponding protein contact maps from the corresponding URL: 
-https://drive.google.com/drive/u/0/folders/1CUmgidEv5L-rxL21CKM_eEPaSPnbhM61](https://gemini.google.com/app/50797586bc5b06c2#:~:text=Gemini%20%E8%AF%B4-,Protein%20Contact%20Map,evolutionaryscale.ai,-Neon)
+You can generate the corresponding protein structures and contact maps yourself via the official ESM3 platform: https://biohub.ai/models/esm3.
 
 ## ✨ Operating System
 MAFI was developed on a Linux environment with CUDA 12.4
